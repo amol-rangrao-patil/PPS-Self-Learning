@@ -1,0 +1,510 @@
+%PDF-1.4
+%‚„œ”
+1 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+2 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold >>
+endobj
+3 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Courier >>
+endobj
+4 0 obj
+<< /Length 2908 >>
+stream
+q 0.975 0.982 0.992 rg 0 0 612 792 re f Q
+q 0.975 0.982 0.992 rg 0.00 0.00 612.00 792.00 re f Q
+q 0.075 0.140 0.250 rg 0.00 586.00 612.00 206.00 re f Q
+q 0.130 0.570 0.780 rg 48.00 604.00 8.00 152.00 re f Q
+BT /F2 11 Tf 0.760 0.860 0.950 rg 1 0 0 1 76.00 735.00 Tm (PROGRAMMING FOR) Tj ET
+BT /F2 27 Tf 1.000 1.000 1.000 rg 1 0 0 1 76.00 691.00 Tm (PROBLEM SOLVING) Tj ET
+BT /F2 13 Tf 0.780 0.880 0.980 rg 1 0 0 1 76.00 650.00 Tm (SELF-LEARNING MODULE) Tj ET
+BT /F1 9.5 Tf 0.820 0.880 0.950 rg 1 0 0 1 76.00 623.00 Tm (Assignments 1-5  |  C programming) Tj ET
+BT /F2 9 Tf 0.130 0.450 0.690 rg 1 0 0 1 52.00 548.00 Tm (SUBMISSION DETAILS) Tj ET
+q 1.000 1.000 1.000 rg 48.00 310.00 516.00 218.00 re f Q
+q 0.840 0.880 0.920 RG 0.7 w 48.00 310.00 516.00 218.00 re S Q
+BT /F2 7.2 Tf 0.450 0.520 0.610 rg 1 0 0 1 68.00 496.00 Tm (STUDENT) Tj ET
+BT /F1 10 Tf 0.120 0.160 0.220 rg 1 0 0 1 204.00 496.00 Tm (Amol Rangrao Patil) Tj ET
+BT /F2 7.2 Tf 0.450 0.520 0.610 rg 1 0 0 1 68.00 465.00 Tm (ROLL NUMBER / PRN) Tj ET
+BT /F1 10 Tf 0.120 0.160 0.220 rg 1 0 0 1 204.00 465.00 Tm (57) Tj ET
+BT /F2 7.2 Tf 0.450 0.520 0.610 rg 1 0 0 1 68.00 434.00 Tm (BRANCH) Tj ET
+BT /F1 10 Tf 0.120 0.160 0.220 rg 1 0 0 1 204.00 434.00 Tm (Computer Science and Engineering \(Data Science\)) Tj ET
+BT /F2 7.2 Tf 0.450 0.520 0.610 rg 1 0 0 1 68.00 403.00 Tm (DIVISION / BATCH) Tj ET
+BT /F1 10 Tf 0.120 0.160 0.220 rg 1 0 0 1 204.00 403.00 Tm (F3) Tj ET
+BT /F2 7.2 Tf 0.450 0.520 0.610 rg 1 0 0 1 68.00 372.00 Tm (ACADEMIC YEAR) Tj ET
+BT /F1 10 Tf 0.120 0.160 0.220 rg 1 0 0 1 204.00 372.00 Tm (2025-26) Tj ET
+BT /F2 7.2 Tf 0.450 0.520 0.610 rg 1 0 0 1 68.00 341.00 Tm (REPOSITORY) Tj ET
+BT /F1 10 Tf 0.120 0.160 0.220 rg 1 0 0 1 204.00 341.00 Tm (github.com/amol-rangrao-patil/PPS-Self-Learning) Tj ET
+BT /F2 9 Tf 0.130 0.450 0.690 rg 1 0 0 1 52.00 265.00 Tm (SUBMISSION CONTENT) Tj ET
+BT /F1 10 Tf 0.160 0.200 0.270 rg 1 0 0 1 52.00 244.00 Tm (Debugging exercises, file handling, multiple student records, repository documentation,) Tj ET
+BT /F1 10 Tf 0.160 0.200 0.270 rg 1 0 0 1 52.00 229.00 Tm (and commented source code.) Tj ET
+BT /F1 9.2 Tf 0.160 0.200 0.270 rg 1 0 0 1 52.00 194.00 Tm (Execution transcripts in this report were captured from local program runs. Demo records) Tj ET
+BT /F1 9.2 Tf 0.160 0.200 0.270 rg 1 0 0 1 52.00 180.00 Tm (are identified as sample data; repository evidence describes the online state actually) Tj ET
+BT /F1 9.2 Tf 0.160 0.200 0.270 rg 1 0 0 1 52.00 166.00 Tm (verified.) Tj ET
+q 0.800 0.840 0.890 RG 0.80 w 48.00 70.00 m 564.00 70.00 l S Q
+BT /F1 8 Tf 0.400 0.460 0.550 rg 1 0 0 1 52.00 52.00 Tm (Prepared for the PPS self-learning module) Tj ET
+q 0.820 0.850 0.890 RG 0.60 w 48.00 42.00 m 564.00 42.00 l S Q
+BT /F1 7.3 Tf 0.400 0.460 0.550 rg 1 0 0 1 48.00 26.00 Tm (Amol Rangrao Patil  |  Academic year 2025-26) Tj ET
+BT /F1 7.3 Tf 0.400 0.460 0.550 rg 1 0 0 1 523.00 26.00 Tm (01 / 08) Tj ET
+endstream
+endobj
+5 0 obj
+<< /Type /Page /Parent 20 /MediaBox [0 0 612 792] /Resources << /Font << /F1 1 0 R /F2 2 0 R /F3 3 0 R >> >> /Contents 4 0 R >>
+endobj
+6 0 obj
+<< /Length 3312 >>
+stream
+q 0.975 0.982 0.992 rg 0 0 612 792 re f Q
+q 0.075 0.140 0.250 rg 0.00 770.00 612.00 22.00 re f Q
+BT /F2 8 Tf 1.000 1.000 1.000 rg 1 0 0 1 48.00 778.00 Tm (PPS  /  SELF-LEARNING MODULE) Tj ET
+BT /F1 7.4 Tf 0.790 0.860 0.940 rg 1 0 0 1 414.00 778.00 Tm (SUBMISSION REPORT) Tj ET
+BT /F2 21 Tf 0.075 0.140 0.250 rg 1 0 0 1 48.00 738.00 Tm (Repository and evidence) Tj ET
+BT /F1 9 Tf 0.350 0.420 0.520 rg 1 0 0 1 49.00 718.00 Tm (Verified repository details; no screenshots or publication claims have been fabricated.) Tj ET
+q 0.130 0.450 0.690 RG 1.20 w 48.00 705.00 m 564.00 705.00 l S Q
+BT /F2 11.2 Tf 0.075 0.140 0.250 rg 1 0 0 1 52.00 681.00 Tm (Public repository) Tj ET
+BT /F1 9.5 Tf 0.160 0.200 0.270 rg 1 0 0 1 52.00 664.00 Tm (Repository: https://github.com/amol-rangrao-patil/PPS-Self-Learning) Tj ET
+BT /F2 9.3 Tf 0.120 0.160 0.220 rg 1 0 0 1 52.00 645.00 Tm (Branch checked: main) Tj ET
+BT /F1 9.3 Tf 0.120 0.160 0.220 rg 1 0 0 1 52.00 630.00 Tm (Latest visible commit: 72a7b8f - Initial commit) Tj ET
+BT /F2 11.2 Tf 0.075 0.140 0.250 rg 1 0 0 1 52.00 608.00 Tm (What was visible online) Tj ET
+BT /F1 9.2 Tf 0.160 0.200 0.270 rg 1 0 0 1 52.00 591.00 Tm (The GitHub repository contents view showed README.md as the only file on main. The commit) Tj ET
+BT /F1 9.2 Tf 0.160 0.200 0.270 rg 1 0 0 1 52.00 578.00 Tm (list showed one initial commit. This was checked before the local submission changes were) Tj ET
+BT /F1 9.2 Tf 0.160 0.200 0.270 rg 1 0 0 1 52.00 565.00 Tm (prepared.) Tj ET
+q 1.000 0.960 0.910 rg 52.00 459.00 508.00 78.00 re f Q
+q 0.910 0.720 0.480 RG 0.7 w 52.00 459.00 508.00 78.00 re S Q
+BT /F2 8 Tf 0.570 0.310 0.080 rg 1 0 0 1 64.00 517.00 Tm (PUBLISHING STATUS) Tj ET
+BT /F1 8.6 Tf 0.350 0.250 0.150 rg 1 0 0 1 64.00 500.00 Tm (The assignment sources and this updated report are in the local working copy and) Tj ET
+BT /F1 8.6 Tf 0.350 0.250 0.150 rg 1 0 0 1 64.00 488.00 Tm (have not been pushed to GitHub. The local README has also been updated. Publish) Tj ET
+BT /F1 8.6 Tf 0.350 0.250 0.150 rg 1 0 0 1 64.00 476.00 Tm (the project files before treating the online repository as the finished) Tj ET
+BT /F1 8.6 Tf 0.350 0.250 0.150 rg 1 0 0 1 64.00 464.00 Tm (submission.) Tj ET
+BT /F2 11.2 Tf 0.075 0.140 0.250 rg 1 0 0 1 52.00 437.00 Tm (Local project files) Tj ET
+BT /F1 8.7 Tf 0.120 0.160 0.220 rg 1 0 0 1 60.00 420.00 Tm (- README.md - student details, assignment index, and build/run instructions) Tj ET
+BT /F1 8.7 Tf 0.120 0.160 0.220 rg 1 0 0 1 60.00 405.00 Tm (- PPS_C_Programs/ - six C source files for assignments 1, 2, 3, and 5) Tj ET
+BT /F1 8.7 Tf 0.120 0.160 0.220 rg 1 0 0 1 60.00 390.00 Tm (- PPS_Submission_Report.pdf - this report) Tj ET
+BT /F1 8.7 Tf 0.120 0.160 0.220 rg 1 0 0 1 60.00 375.00 Tm (- PPS_Complete_Guide.pdf - supplied guide) Tj ET
+BT /F1 8.3 Tf 0.420 0.470 0.540 rg 1 0 0 1 52.00 357.00 Tm (Evidence limitation: the report records the repository listing and commit returned by) Tj ET
+BT /F1 8.3 Tf 0.420 0.470 0.540 rg 1 0 0 1 52.00 346.00 Tm (GitHub; it does not include a screenshot of GitHub.) Tj ET
+q 0.820 0.850 0.890 RG 0.60 w 48.00 42.00 m 564.00 42.00 l S Q
+BT /F1 7.3 Tf 0.400 0.460 0.550 rg 1 0 0 1 48.00 26.00 Tm (Amol Rangrao Patil  |  Academic year 2025-26) Tj ET
+BT /F1 7.3 Tf 0.400 0.460 0.550 rg 1 0 0 1 523.00 26.00 Tm (02 / 08) Tj ET
+endstream
+endobj
+7 0 obj
+<< /Type /Page /Parent 20 /MediaBox [0 0 612 792] /Resources << /Font << /F1 1 0 R /F2 2 0 R /F3 3 0 R >> >> /Contents 6 0 R >>
+endobj
+8 0 obj
+<< /Length 6811 >>
+stream
+q 0.975 0.982 0.992 rg 0 0 612 792 re f Q
+q 0.075 0.140 0.250 rg 0.00 770.00 612.00 22.00 re f Q
+BT /F2 8 Tf 1.000 1.000 1.000 rg 1 0 0 1 48.00 778.00 Tm (PPS  /  SELF-LEARNING MODULE) Tj ET
+BT /F1 7.4 Tf 0.790 0.860 0.940 rg 1 0 0 1 414.00 778.00 Tm (SUBMISSION REPORT) Tj ET
+BT /F2 21 Tf 0.075 0.140 0.250 rg 1 0 0 1 48.00 738.00 Tm (Assignment 1 | AI-assisted debugging) Tj ET
+BT /F1 9 Tf 0.350 0.420 0.520 rg 1 0 0 1 49.00 718.00 Tm (Three corrected programs; source shown from the submitted files and outputs from local runs.) Tj ET
+q 0.130 0.450 0.690 RG 1.20 w 48.00 705.00 m 564.00 705.00 l S Q
+BT /F1 8.8 Tf 0.160 0.200 0.270 rg 1 0 0 1 52.00 681.00 Tm (Build check: GCC 16.2.0 with -std=c11 -Wall -Wextra -Wpedantic. All three programs compiled) Tj ET
+BT /F1 8.8 Tf 0.160 0.200 0.270 rg 1 0 0 1 52.00 669.00 Tm (and exited with status 0.) Tj ET
+BT /F2 11.2 Tf 0.075 0.140 0.250 rg 1 0 0 1 52.00 654.00 Tm (1A - Age input) Tj ET
+BT /F1 7.7 Tf 0.160 0.200 0.270 rg 1 0 0 1 58.00 637.00 Tm (Added the missing statement terminator and passed the variable address to scanf.  Test input:) Tj ET
+BT /F1 7.7 Tf 0.160 0.200 0.270 rg 1 0 0 1 58.00 627.60 Tm (age = 21) Tj ET
+q 0.945 0.957 0.973 rg 58.00 549.50 516.00 66.70 re f Q
+q 0.830 0.870 0.910 RG 0.7 w 58.00 549.50 516.00 66.70 re S Q
+BT /F3 5.9 Tf 0.120 0.180 0.250 rg 1 0 0 1 63.00 605.30 Tm (#include <stdio.h>) Tj ET
+BT /F3 5.9 Tf 0.120 0.180 0.250 rg 1 0 0 1 63.00 592.70 Tm (int main\(\) {) Tj ET
+BT /F3 5.9 Tf 0.120 0.180 0.250 rg 1 0 0 1 63.00 586.40 Tm (    int age;                          /* FIX 1: missing semicolon added */) Tj ET
+BT /F3 5.9 Tf 0.120 0.180 0.250 rg 1 0 0 1 63.00 580.10 Tm (    printf\("Enter your age: "\);) Tj ET
+BT /F3 5.9 Tf 0.120 0.180 0.250 rg 1 0 0 1 63.00 573.80 Tm (    scanf\("%d", &age\);                /* FIX 2: & \(address-of\) added for scanf */) Tj ET
+BT /F3 5.9 Tf 0.120 0.180 0.250 rg 1 0 0 1 63.00 567.50 Tm (    printf\("Your age is %d\\n", age\);) Tj ET
+BT /F3 5.9 Tf 0.120 0.180 0.250 rg 1 0 0 1 63.00 561.20 Tm (    return 0;) Tj ET
+BT /F3 5.9 Tf 0.120 0.180 0.250 rg 1 0 0 1 63.00 554.90 Tm (}) Tj ET
+BT /F2 7.2 Tf 0.350 0.420 0.520 rg 1 0 0 1 58.00 545.50 Tm (Captured output) Tj ET
+q 0.945 0.957 0.973 rg 58.00 525.80 516.00 16.70 re f Q
+q 0.830 0.870 0.910 RG 0.7 w 58.00 525.80 516.00 16.70 re S Q
+BT /F3 6.1 Tf 0.120 0.180 0.250 rg 1 0 0 1 63.00 531.40 Tm (Enter your age: Your age is 21) Tj ET
+BT /F2 11.2 Tf 0.075 0.140 0.250 rg 1 0 0 1 52.00 514.80 Tm (1B - Result condition) Tj ET
+BT /F1 7.7 Tf 0.160 0.200 0.270 rg 1 0 0 1 58.00 497.80 Tm (Replaced assignment in the condition with a comparison \(>=\). The configured marks value is 35.) Tj ET
+BT /F1 7.7 Tf 0.160 0.200 0.270 rg 1 0 0 1 58.00 488.40 Tm (Test: program default marks = 35) Tj ET
+q 0.945 0.957 0.973 rg 58.00 391.40 516.00 85.60 re f Q
+q 0.830 0.870 0.910 RG 0.7 w 58.00 391.40 516.00 85.60 re S Q
+BT /F3 5.9 Tf 0.120 0.180 0.250 rg 1 0 0 1 63.00 466.10 Tm (#include <stdio.h>) Tj ET
+BT /F3 5.9 Tf 0.120 0.180 0.250 rg 1 0 0 1 63.00 453.50 Tm (int main\(\) {) Tj ET
+BT /F3 5.9 Tf 0.120 0.180 0.250 rg 1 0 0 1 63.00 447.20 Tm (    int marks = 35;) Tj ET
+BT /F3 5.9 Tf 0.120 0.180 0.250 rg 1 0 0 1 63.00 440.90 Tm (    printf\("Checking student result...\\n"\);) Tj ET
+BT /F3 5.9 Tf 0.120 0.180 0.250 rg 1 0 0 1 63.00 434.60 Tm (    if \(marks >= 40\) {                /* FIX: '=' \(assignment\) replaced by '>=' \(comparison\) */) Tj ET
+BT /F3 5.9 Tf 0.120 0.180 0.250 rg 1 0 0 1 63.00 428.30 Tm (        printf\("Student has passed!\\n"\);) Tj ET
+BT /F3 5.9 Tf 0.120 0.180 0.250 rg 1 0 0 1 63.00 422.00 Tm (    } else {) Tj ET
+BT /F3 5.9 Tf 0.120 0.180 0.250 rg 1 0 0 1 63.00 415.70 Tm (        printf\("Student has failed.\\n"\);) Tj ET
+BT /F3 5.9 Tf 0.120 0.180 0.250 rg 1 0 0 1 63.00 409.40 Tm (    }) Tj ET
+BT /F3 5.9 Tf 0.120 0.180 0.250 rg 1 0 0 1 63.00 403.10 Tm (    return 0;) Tj ET
+BT /F3 5.9 Tf 0.120 0.180 0.250 rg 1 0 0 1 63.00 396.80 Tm (}) Tj ET
+BT /F2 7.2 Tf 0.350 0.420 0.520 rg 1 0 0 1 58.00 387.40 Tm (Captured output) Tj ET
+q 0.945 0.957 0.973 rg 58.00 361.00 516.00 23.40 re f Q
+q 0.830 0.870 0.910 RG 0.7 w 58.00 361.00 516.00 23.40 re S Q
+BT /F3 6.1 Tf 0.120 0.180 0.250 rg 1 0 0 1 63.00 373.30 Tm (Checking student result...) Tj ET
+BT /F3 6.1 Tf 0.120 0.180 0.250 rg 1 0 0 1 63.00 366.60 Tm (Student has failed.) Tj ET
+BT /F2 11.2 Tf 0.075 0.140 0.250 rg 1 0 0 1 52.00 350.00 Tm (1C - Countdown) Tj ET
+BT /F1 7.7 Tf 0.160 0.200 0.270 rg 1 0 0 1 58.00 333.00 Tm (Changed the loop update to decrement the counter so it reaches the terminating condition.  Test:) Tj ET
+BT /F1 7.7 Tf 0.160 0.200 0.270 rg 1 0 0 1 58.00 323.60 Tm (program default count = 5) Tj ET
+q 0.945 0.957 0.973 rg 58.00 226.60 516.00 85.60 re f Q
+q 0.830 0.870 0.910 RG 0.7 w 58.00 226.60 516.00 85.60 re S Q
+BT /F3 5.9 Tf 0.120 0.180 0.250 rg 1 0 0 1 63.00 301.30 Tm (#include <stdio.h>) Tj ET
+BT /F3 5.9 Tf 0.120 0.180 0.250 rg 1 0 0 1 63.00 288.70 Tm (int main\(\) {) Tj ET
+BT /F3 5.9 Tf 0.120 0.180 0.250 rg 1 0 0 1 63.00 282.40 Tm (    int count = 5;) Tj ET
+BT /F3 5.9 Tf 0.120 0.180 0.250 rg 1 0 0 1 63.00 276.10 Tm (    printf\("Starting countdown:\\n"\);) Tj ET
+BT /F3 5.9 Tf 0.120 0.180 0.250 rg 1 0 0 1 63.00 269.80 Tm (    while \(count > 0\) {) Tj ET
+BT /F3 5.9 Tf 0.120 0.180 0.250 rg 1 0 0 1 63.00 263.50 Tm (        printf\("Count: %d\\n", count\);) Tj ET
+BT /F3 5.9 Tf 0.120 0.180 0.250 rg 1 0 0 1 63.00 257.20 Tm (        count--;                      /* FIX: count++ changed to count-- so loop ends */) Tj ET
+BT /F3 5.9 Tf 0.120 0.180 0.250 rg 1 0 0 1 63.00 250.90 Tm (    }) Tj ET
+BT /F3 5.9 Tf 0.120 0.180 0.250 rg 1 0 0 1 63.00 244.60 Tm (    printf\("Done!\\n"\);) Tj ET
+BT /F3 5.9 Tf 0.120 0.180 0.250 rg 1 0 0 1 63.00 238.30 Tm (    return 0;) Tj ET
+BT /F3 5.9 Tf 0.120 0.180 0.250 rg 1 0 0 1 63.00 232.00 Tm (}) Tj ET
+BT /F2 7.2 Tf 0.350 0.420 0.520 rg 1 0 0 1 58.00 222.60 Tm (Captured output) Tj ET
+q 0.945 0.957 0.973 rg 58.00 162.70 516.00 56.90 re f Q
+q 0.830 0.870 0.910 RG 0.7 w 58.00 162.70 516.00 56.90 re S Q
+BT /F3 6.1 Tf 0.120 0.180 0.250 rg 1 0 0 1 63.00 208.50 Tm (Starting countdown:) Tj ET
+BT /F3 6.1 Tf 0.120 0.180 0.250 rg 1 0 0 1 63.00 201.80 Tm (Count: 5) Tj ET
+BT /F3 6.1 Tf 0.120 0.180 0.250 rg 1 0 0 1 63.00 195.10 Tm (Count: 4) Tj ET
+BT /F3 6.1 Tf 0.120 0.180 0.250 rg 1 0 0 1 63.00 188.40 Tm (Count: 3) Tj ET
+BT /F3 6.1 Tf 0.120 0.180 0.250 rg 1 0 0 1 63.00 181.70 Tm (Count: 2) Tj ET
+BT /F3 6.1 Tf 0.120 0.180 0.250 rg 1 0 0 1 63.00 175.00 Tm (Count: 1) Tj ET
+BT /F3 6.1 Tf 0.120 0.180 0.250 rg 1 0 0 1 63.00 168.30 Tm (Done!) Tj ET
+q 0.820 0.850 0.890 RG 0.60 w 48.00 42.00 m 564.00 42.00 l S Q
+BT /F1 7.3 Tf 0.400 0.460 0.550 rg 1 0 0 1 48.00 26.00 Tm (Amol Rangrao Patil  |  Academic year 2025-26) Tj ET
+BT /F1 7.3 Tf 0.400 0.460 0.550 rg 1 0 0 1 523.00 26.00 Tm (03 / 08) Tj ET
+endstream
+endobj
+9 0 obj
+<< /Type /Page /Parent 20 /MediaBox [0 0 612 792] /Resources << /Font << /F1 1 0 R /F2 2 0 R /F3 3 0 R >> >> /Contents 8 0 R >>
+endobj
+10 0 obj
+<< /Length 5307 >>
+stream
+q 0.975 0.982 0.992 rg 0 0 612 792 re f Q
+q 0.075 0.140 0.250 rg 0.00 770.00 612.00 22.00 re f Q
+BT /F2 8 Tf 1.000 1.000 1.000 rg 1 0 0 1 48.00 778.00 Tm (PPS  /  SELF-LEARNING MODULE) Tj ET
+BT /F1 7.4 Tf 0.790 0.860 0.940 rg 1 0 0 1 414.00 778.00 Tm (SUBMISSION REPORT) Tj ET
+BT /F2 21 Tf 0.075 0.140 0.250 rg 1 0 0 1 48.00 738.00 Tm (Assignment 2 | Basic file I/O) Tj ET
+BT /F1 9 Tf 0.350 0.420 0.520 rg 1 0 0 1 49.00 718.00 Tm (Writes one student record to student.txt, then reads it back.) Tj ET
+q 0.130 0.450 0.690 RG 1.20 w 48.00 705.00 m 564.00 705.00 l S Q
+BT /F1 8.8 Tf 0.160 0.200 0.270 rg 1 0 0 1 52.00 681.00 Tm (Test input: roll number 57 and the one-word name Amol \(provided student details\). The output) Tj ET
+BT /F1 8.8 Tf 0.160 0.200 0.270 rg 1 0 0 1 52.00 669.00 Tm (file was created in a temporary run directory.) Tj ET
+BT /F2 11.2 Tf 0.075 0.140 0.250 rg 1 0 0 1 52.00 651.00 Tm (Source: assignment2.c) Tj ET
+q 0.945 0.957 0.973 rg 52.00 346.20 516.00 287.80 re f Q
+q 0.830 0.870 0.910 RG 0.7 w 52.00 346.20 516.00 287.80 re S Q
+BT /F3 6.7 Tf 0.120 0.180 0.250 rg 1 0 0 1 59.00 620.30 Tm (#include <stdio.h>) Tj ET
+BT /F3 6.7 Tf 0.120 0.180 0.250 rg 1 0 0 1 59.00 605.50 Tm (int main\(\) {) Tj ET
+BT /F3 6.7 Tf 0.120 0.180 0.250 rg 1 0 0 1 59.00 598.10 Tm (    int rollNo;) Tj ET
+BT /F3 6.7 Tf 0.120 0.180 0.250 rg 1 0 0 1 59.00 590.70 Tm (    char name[50];) Tj ET
+BT /F3 6.7 Tf 0.120 0.180 0.250 rg 1 0 0 1 59.00 575.90 Tm (    /* STEP 1: WRITE DATA TO A FILE */) Tj ET
+BT /F3 6.7 Tf 0.120 0.180 0.250 rg 1 0 0 1 59.00 568.50 Tm (    FILE *file = fopen\("student.txt", "w"\);) Tj ET
+BT /F3 6.7 Tf 0.120 0.180 0.250 rg 1 0 0 1 59.00 561.10 Tm (    if \(file == NULL\) {) Tj ET
+BT /F3 6.7 Tf 0.120 0.180 0.250 rg 1 0 0 1 59.00 553.70 Tm (        printf\("Error opening file for writing!\\n"\);) Tj ET
+BT /F3 6.7 Tf 0.120 0.180 0.250 rg 1 0 0 1 59.00 546.30 Tm (        return 1;) Tj ET
+BT /F3 6.7 Tf 0.120 0.180 0.250 rg 1 0 0 1 59.00 538.90 Tm (    }) Tj ET
+BT /F3 6.7 Tf 0.120 0.180 0.250 rg 1 0 0 1 59.00 524.10 Tm (    printf\("Enter Roll Number: "\);) Tj ET
+BT /F3 6.7 Tf 0.120 0.180 0.250 rg 1 0 0 1 59.00 516.70 Tm (    scanf\("%d", &rollNo\);) Tj ET
+BT /F3 6.7 Tf 0.120 0.180 0.250 rg 1 0 0 1 59.00 509.30 Tm (    printf\("Enter Name: "\);) Tj ET
+BT /F3 6.7 Tf 0.120 0.180 0.250 rg 1 0 0 1 59.00 501.90 Tm (    scanf\("%49s", name\);) Tj ET
+BT /F3 6.7 Tf 0.120 0.180 0.250 rg 1 0 0 1 59.00 487.10 Tm (    fprintf\(file, "Roll Number: %d\\nName: %s\\n", rollNo, name\);) Tj ET
+BT /F3 6.7 Tf 0.120 0.180 0.250 rg 1 0 0 1 59.00 479.70 Tm (    fclose\(file\);) Tj ET
+BT /F3 6.7 Tf 0.120 0.180 0.250 rg 1 0 0 1 59.00 472.30 Tm (    printf\("Data successfully written to 'student.txt'!\\n\\n"\);) Tj ET
+BT /F3 6.7 Tf 0.120 0.180 0.250 rg 1 0 0 1 59.00 457.50 Tm (    /* STEP 2: READ DATA BACK FROM THE FILE */) Tj ET
+BT /F3 6.7 Tf 0.120 0.180 0.250 rg 1 0 0 1 59.00 450.10 Tm (    file = fopen\("student.txt", "r"\);) Tj ET
+BT /F3 6.7 Tf 0.120 0.180 0.250 rg 1 0 0 1 59.00 442.70 Tm (    if \(file == NULL\) {) Tj ET
+BT /F3 6.7 Tf 0.120 0.180 0.250 rg 1 0 0 1 59.00 435.30 Tm (        printf\("Error opening file for reading!\\n"\);) Tj ET
+BT /F3 6.7 Tf 0.120 0.180 0.250 rg 1 0 0 1 59.00 427.90 Tm (        return 1;) Tj ET
+BT /F3 6.7 Tf 0.120 0.180 0.250 rg 1 0 0 1 59.00 420.50 Tm (    }) Tj ET
+BT /F3 6.7 Tf 0.120 0.180 0.250 rg 1 0 0 1 59.00 405.70 Tm (    printf\("--- Reading from student.txt ---\\n"\);) Tj ET
+BT /F3 6.7 Tf 0.120 0.180 0.250 rg 1 0 0 1 59.00 398.30 Tm (    char buffer[100];) Tj ET
+BT /F3 6.7 Tf 0.120 0.180 0.250 rg 1 0 0 1 59.00 390.90 Tm (    while \(fgets\(buffer, sizeof\(buffer\), file\) != NULL\) {) Tj ET
+BT /F3 6.7 Tf 0.120 0.180 0.250 rg 1 0 0 1 59.00 383.50 Tm (        printf\("%s", buffer\);) Tj ET
+BT /F3 6.7 Tf 0.120 0.180 0.250 rg 1 0 0 1 59.00 376.10 Tm (    }) Tj ET
+BT /F3 6.7 Tf 0.120 0.180 0.250 rg 1 0 0 1 59.00 368.70 Tm (    fclose\(file\);) Tj ET
+BT /F3 6.7 Tf 0.120 0.180 0.250 rg 1 0 0 1 59.00 361.30 Tm (    return 0;) Tj ET
+BT /F3 6.7 Tf 0.120 0.180 0.250 rg 1 0 0 1 59.00 353.90 Tm (}) Tj ET
+BT /F2 9 Tf 0.075 0.140 0.250 rg 1 0 0 1 52.00 334.20 Tm (Captured program output) Tj ET
+q 0.945 0.957 0.973 rg 52.00 265.20 516.00 61.00 re f Q
+q 0.830 0.870 0.910 RG 0.7 w 52.00 265.20 516.00 61.00 re S Q
+BT /F3 7.2 Tf 0.120 0.180 0.250 rg 1 0 0 1 60.00 311.00 Tm (Enter Roll Number: Enter Name: Data successfully written to 'student.txt'!) Tj ET
+BT /F3 7.2 Tf 0.120 0.180 0.250 rg 1 0 0 1 60.00 293.00 Tm (--- Reading from student.txt ---) Tj ET
+BT /F3 7.2 Tf 0.120 0.180 0.250 rg 1 0 0 1 60.00 284.00 Tm (Roll Number: 57) Tj ET
+BT /F3 7.2 Tf 0.120 0.180 0.250 rg 1 0 0 1 60.00 275.00 Tm (Name: Amol) Tj ET
+BT /F2 8.5 Tf 0.075 0.140 0.250 rg 1 0 0 1 52.00 253.20 Tm (Contents written to student.txt) Tj ET
+q 0.945 0.957 0.973 rg 52.00 204.20 516.00 34.00 re f Q
+q 0.830 0.870 0.910 RG 0.7 w 52.00 204.20 516.00 34.00 re S Q
+BT /F3 7.2 Tf 0.120 0.180 0.250 rg 1 0 0 1 60.00 223.00 Tm (Roll Number: 57) Tj ET
+BT /F3 7.2 Tf 0.120 0.180 0.250 rg 1 0 0 1 60.00 214.00 Tm (Name: Amol) Tj ET
+q 0.820 0.850 0.890 RG 0.60 w 48.00 42.00 m 564.00 42.00 l S Q
+BT /F1 7.3 Tf 0.400 0.460 0.550 rg 1 0 0 1 48.00 26.00 Tm (Amol Rangrao Patil  |  Academic year 2025-26) Tj ET
+BT /F1 7.3 Tf 0.400 0.460 0.550 rg 1 0 0 1 523.00 26.00 Tm (04 / 08) Tj ET
+endstream
+endobj
+11 0 obj
+<< /Type /Page /Parent 20 /MediaBox [0 0 612 792] /Resources << /Font << /F1 1 0 R /F2 2 0 R /F3 3 0 R >> >> /Contents 10 0 R >>
+endobj
+12 0 obj
+<< /Length 6741 >>
+stream
+q 0.975 0.982 0.992 rg 0 0 612 792 re f Q
+q 0.075 0.140 0.250 rg 0.00 770.00 612.00 22.00 re f Q
+BT /F2 8 Tf 1.000 1.000 1.000 rg 1 0 0 1 48.00 778.00 Tm (PPS  /  SELF-LEARNING MODULE) Tj ET
+BT /F1 7.4 Tf 0.790 0.860 0.940 rg 1 0 0 1 414.00 778.00 Tm (SUBMISSION REPORT) Tj ET
+BT /F2 21 Tf 0.075 0.140 0.250 rg 1 0 0 1 48.00 738.00 Tm (Assignment 3 | Multiple student records) Tj ET
+BT /F1 9 Tf 0.350 0.420 0.520 rg 1 0 0 1 49.00 718.00 Tm (Stores three records in class_records.txt and reads the saved lines back.) Tj ET
+q 0.130 0.450 0.690 RG 1.20 w 48.00 705.00 m 564.00 705.00 l S Q
+BT /F1 8.5 Tf 0.160 0.200 0.270 rg 1 0 0 1 52.00 681.00 Tm (Test input uses Amol with the provided roll number, followed by clearly labeled sample) Tj ET
+BT /F1 8.5 Tf 0.160 0.200 0.270 rg 1 0 0 1 52.00 669.50 Tm (entries Student2 and Student3. The latter are demo values, not real student records.) Tj ET
+BT /F2 11.2 Tf 0.075 0.140 0.250 rg 1 0 0 1 52.00 653.00 Tm (Source: assignment3.c) Tj ET
+q 0.945 0.957 0.973 rg 52.00 324.80 516.00 311.20 re f Q
+q 0.830 0.870 0.910 RG 0.7 w 52.00 324.80 516.00 311.20 re S Q
+BT /F3 6.1 Tf 0.120 0.180 0.250 rg 1 0 0 1 58.00 623.90 Tm (#include <stdio.h>) Tj ET
+BT /F3 6.1 Tf 0.120 0.180 0.250 rg 1 0 0 1 58.00 610.30 Tm (int main\(\) {) Tj ET
+BT /F3 6.1 Tf 0.120 0.180 0.250 rg 1 0 0 1 58.00 603.50 Tm (    int n = 3;                 /* number of students */) Tj ET
+BT /F3 6.1 Tf 0.120 0.180 0.250 rg 1 0 0 1 58.00 596.70 Tm (    int rollNo;) Tj ET
+BT /F3 6.1 Tf 0.120 0.180 0.250 rg 1 0 0 1 58.00 589.90 Tm (    char name[50];) Tj ET
+BT /F3 6.1 Tf 0.120 0.180 0.250 rg 1 0 0 1 58.00 583.10 Tm (    float marks;) Tj ET
+BT /F3 6.1 Tf 0.120 0.180 0.250 rg 1 0 0 1 58.00 569.50 Tm (    /* STEP 1: WRITE MULTIPLE RECORDS TO A FILE */) Tj ET
+BT /F3 6.1 Tf 0.120 0.180 0.250 rg 1 0 0 1 58.00 562.70 Tm (    FILE *file = fopen\("class_records.txt", "w"\);) Tj ET
+BT /F3 6.1 Tf 0.120 0.180 0.250 rg 1 0 0 1 58.00 555.90 Tm (    if \(file == NULL\) {) Tj ET
+BT /F3 6.1 Tf 0.120 0.180 0.250 rg 1 0 0 1 58.00 549.10 Tm (        printf\("Error opening file for writing!\\n"\);) Tj ET
+BT /F3 6.1 Tf 0.120 0.180 0.250 rg 1 0 0 1 58.00 542.30 Tm (        return 1;) Tj ET
+BT /F3 6.1 Tf 0.120 0.180 0.250 rg 1 0 0 1 58.00 535.50 Tm (    }) Tj ET
+BT /F3 6.1 Tf 0.120 0.180 0.250 rg 1 0 0 1 58.00 521.90 Tm (    printf\("--- Enter Details for %d Students ---\\n", n\);) Tj ET
+BT /F3 6.1 Tf 0.120 0.180 0.250 rg 1 0 0 1 58.00 515.10 Tm (    for \(int i = 0; i < n; i++\) {) Tj ET
+BT /F3 6.1 Tf 0.120 0.180 0.250 rg 1 0 0 1 58.00 508.30 Tm (        printf\("\\nStudent %d:\\n", i + 1\);) Tj ET
+BT /F3 6.1 Tf 0.120 0.180 0.250 rg 1 0 0 1 58.00 501.50 Tm (        printf\("Enter Roll Number: "\);) Tj ET
+BT /F3 6.1 Tf 0.120 0.180 0.250 rg 1 0 0 1 58.00 494.70 Tm (        scanf\("%d", &rollNo\);) Tj ET
+BT /F3 6.1 Tf 0.120 0.180 0.250 rg 1 0 0 1 58.00 487.90 Tm (        printf\("Enter Name: "\);) Tj ET
+BT /F3 6.1 Tf 0.120 0.180 0.250 rg 1 0 0 1 58.00 481.10 Tm (        scanf\("%49s", name\);) Tj ET
+BT /F3 6.1 Tf 0.120 0.180 0.250 rg 1 0 0 1 58.00 474.30 Tm (        printf\("Enter Marks: "\);) Tj ET
+BT /F3 6.1 Tf 0.120 0.180 0.250 rg 1 0 0 1 58.00 467.50 Tm (        scanf\("%f", &marks\);) Tj ET
+BT /F3 6.1 Tf 0.120 0.180 0.250 rg 1 0 0 1 58.00 460.70 Tm (        fprintf\(file, "Roll: %d | Name: %s | Marks: %.2f\\n", rollNo, name, marks\);) Tj ET
+BT /F3 6.1 Tf 0.120 0.180 0.250 rg 1 0 0 1 58.00 453.90 Tm (    }) Tj ET
+BT /F3 6.1 Tf 0.120 0.180 0.250 rg 1 0 0 1 58.00 447.10 Tm (    fclose\(file\);) Tj ET
+BT /F3 6.1 Tf 0.120 0.180 0.250 rg 1 0 0 1 58.00 440.30 Tm (    printf\("\\nAll %d records successfully written to 'class_records.txt'!\\n\\n", n\);) Tj ET
+BT /F3 6.1 Tf 0.120 0.180 0.250 rg 1 0 0 1 58.00 426.70 Tm (    /* STEP 2: READ ALL RECORDS BACK FROM THE FILE */) Tj ET
+BT /F3 6.1 Tf 0.120 0.180 0.250 rg 1 0 0 1 58.00 419.90 Tm (    file = fopen\("class_records.txt", "r"\);) Tj ET
+BT /F3 6.1 Tf 0.120 0.180 0.250 rg 1 0 0 1 58.00 413.10 Tm (    if \(file == NULL\) {) Tj ET
+BT /F3 6.1 Tf 0.120 0.180 0.250 rg 1 0 0 1 58.00 406.30 Tm (        printf\("Error opening file for reading!\\n"\);) Tj ET
+BT /F3 6.1 Tf 0.120 0.180 0.250 rg 1 0 0 1 58.00 399.50 Tm (        return 1;) Tj ET
+BT /F3 6.1 Tf 0.120 0.180 0.250 rg 1 0 0 1 58.00 392.70 Tm (    }) Tj ET
+BT /F3 6.1 Tf 0.120 0.180 0.250 rg 1 0 0 1 58.00 379.10 Tm (    printf\("--- Reading Records from class_records.txt ---\\n"\);) Tj ET
+BT /F3 6.1 Tf 0.120 0.180 0.250 rg 1 0 0 1 58.00 372.30 Tm (    char buffer[150];) Tj ET
+BT /F3 6.1 Tf 0.120 0.180 0.250 rg 1 0 0 1 58.00 365.50 Tm (    while \(fgets\(buffer, sizeof\(buffer\), file\) != NULL\) {) Tj ET
+BT /F3 6.1 Tf 0.120 0.180 0.250 rg 1 0 0 1 58.00 358.70 Tm (        printf\("%s", buffer\);) Tj ET
+BT /F3 6.1 Tf 0.120 0.180 0.250 rg 1 0 0 1 58.00 351.90 Tm (    }) Tj ET
+BT /F3 6.1 Tf 0.120 0.180 0.250 rg 1 0 0 1 58.00 345.10 Tm (    fclose\(file\);) Tj ET
+BT /F3 6.1 Tf 0.120 0.180 0.250 rg 1 0 0 1 58.00 338.30 Tm (    return 0;) Tj ET
+BT /F3 6.1 Tf 0.120 0.180 0.250 rg 1 0 0 1 58.00 331.50 Tm (}) Tj ET
+BT /F2 8.7 Tf 0.075 0.140 0.250 rg 1 0 0 1 52.00 314.80 Tm (Captured program output) Tj ET
+q 0.945 0.957 0.973 rg 52.00 181.80 516.00 126.00 re f Q
+q 0.830 0.870 0.910 RG 0.7 w 52.00 181.80 516.00 126.00 re S Q
+BT /F3 6.7 Tf 0.120 0.180 0.250 rg 1 0 0 1 59.00 294.10 Tm (--- Enter Details for 3 Students ---) Tj ET
+BT /F3 6.7 Tf 0.120 0.180 0.250 rg 1 0 0 1 59.00 278.10 Tm (Student 1:) Tj ET
+BT /F3 6.7 Tf 0.120 0.180 0.250 rg 1 0 0 1 59.00 270.10 Tm (Enter Roll Number: Enter Name: Enter Marks: ) Tj ET
+BT /F3 6.7 Tf 0.120 0.180 0.250 rg 1 0 0 1 59.00 262.10 Tm (Student 2:) Tj ET
+BT /F3 6.7 Tf 0.120 0.180 0.250 rg 1 0 0 1 59.00 254.10 Tm (Enter Roll Number: Enter Name: Enter Marks: ) Tj ET
+BT /F3 6.7 Tf 0.120 0.180 0.250 rg 1 0 0 1 59.00 246.10 Tm (Student 3:) Tj ET
+BT /F3 6.7 Tf 0.120 0.180 0.250 rg 1 0 0 1 59.00 238.10 Tm (Enter Roll Number: Enter Name: Enter Marks: ) Tj ET
+BT /F3 6.7 Tf 0.120 0.180 0.250 rg 1 0 0 1 59.00 230.10 Tm (All 3 records successfully written to 'class_records.txt'!) Tj ET
+BT /F3 6.7 Tf 0.120 0.180 0.250 rg 1 0 0 1 59.00 214.10 Tm (--- Reading Records from class_records.txt ---) Tj ET
+BT /F3 6.7 Tf 0.120 0.180 0.250 rg 1 0 0 1 59.00 206.10 Tm (Roll: 57 | Name: Amol | Marks: 85.50) Tj ET
+BT /F3 6.7 Tf 0.120 0.180 0.250 rg 1 0 0 1 59.00 198.10 Tm (Roll: 58 | Name: Student2 | Marks: 78.00) Tj ET
+BT /F3 6.7 Tf 0.120 0.180 0.250 rg 1 0 0 1 59.00 190.10 Tm (Roll: 59 | Name: Student3 | Marks: 92.50) Tj ET
+q 0.820 0.850 0.890 RG 0.60 w 48.00 42.00 m 564.00 42.00 l S Q
+BT /F1 7.3 Tf 0.400 0.460 0.550 rg 1 0 0 1 48.00 26.00 Tm (Amol Rangrao Patil  |  Academic year 2025-26) Tj ET
+BT /F1 7.3 Tf 0.400 0.460 0.550 rg 1 0 0 1 523.00 26.00 Tm (05 / 08) Tj ET
+endstream
+endobj
+13 0 obj
+<< /Type /Page /Parent 20 /MediaBox [0 0 612 792] /Resources << /Font << /F1 1 0 R /F2 2 0 R /F3 3 0 R >> >> /Contents 12 0 R >>
+endobj
+14 0 obj
+<< /Length 3070 >>
+stream
+q 0.975 0.982 0.992 rg 0 0 612 792 re f Q
+q 0.075 0.140 0.250 rg 0.00 770.00 612.00 22.00 re f Q
+BT /F2 8 Tf 1.000 1.000 1.000 rg 1 0 0 1 48.00 778.00 Tm (PPS  /  SELF-LEARNING MODULE) Tj ET
+BT /F1 7.4 Tf 0.790 0.860 0.940 rg 1 0 0 1 414.00 778.00 Tm (SUBMISSION REPORT) Tj ET
+BT /F2 21 Tf 0.075 0.140 0.250 rg 1 0 0 1 48.00 738.00 Tm (Assignment 4 | GitHub and README) Tj ET
+BT /F1 9 Tf 0.350 0.420 0.520 rg 1 0 0 1 49.00 718.00 Tm (README documentation and repository status are recorded separately from execution results.) Tj ET
+q 0.130 0.450 0.690 RG 1.20 w 48.00 705.00 m 564.00 705.00 l S Q
+BT /F2 11.2 Tf 0.075 0.140 0.250 rg 1 0 0 1 52.00 681.00 Tm (README coverage) Tj ET
+BT /F2 8.8 Tf 0.130 0.450 0.690 rg 1 0 0 1 58.00 664.00 Tm (Project purpose) Tj ET
+BT /F1 8.5 Tf 0.160 0.200 0.270 rg 1 0 0 1 72.00 650.00 Tm (Introduces the PPS module and maps each assignment to its source file.) Tj ET
+BT /F2 8.8 Tf 0.130 0.450 0.690 rg 1 0 0 1 58.00 633.00 Tm (Student identity) Tj ET
+BT /F1 8.5 Tf 0.160 0.200 0.270 rg 1 0 0 1 72.00 619.00 Tm (Lists the student details supplied for this submission.) Tj ET
+BT /F2 8.8 Tf 0.130 0.450 0.690 rg 1 0 0 1 58.00 602.00 Tm (Run guide) Tj ET
+BT /F1 8.5 Tf 0.160 0.200 0.270 rg 1 0 0 1 72.00 588.00 Tm (Provides GCC/Clang commands for PowerShell and explains generated files.) Tj ET
+BT /F2 8.8 Tf 0.130 0.450 0.690 rg 1 0 0 1 58.00 571.00 Tm (Scope notes) Tj ET
+BT /F1 8.5 Tf 0.160 0.200 0.270 rg 1 0 0 1 72.00 557.00 Tm (Documents the one-word name input, overwrite behavior, and local output files.) Tj ET
+BT /F2 11.2 Tf 0.075 0.140 0.250 rg 1 0 0 1 52.00 538.00 Tm (Repository proof and next step) Tj ET
+BT /F1 8.8 Tf 0.160 0.200 0.270 rg 1 0 0 1 52.00 521.00 Tm (The public repository URL is included in the README and on the cover. The verified online) Tj ET
+BT /F1 8.8 Tf 0.160 0.200 0.270 rg 1 0 0 1 52.00 509.00 Tm (main branch had one initial commit and only README.md. The assignment sources and final) Tj ET
+BT /F1 8.8 Tf 0.160 0.200 0.270 rg 1 0 0 1 52.00 497.00 Tm (report are local changes at this point, so they still need to be added, committed, and) Tj ET
+BT /F1 8.8 Tf 0.160 0.200 0.270 rg 1 0 0 1 52.00 485.00 Tm (pushed by the repository owner.) Tj ET
+q 0.930 0.960 0.990 rg 52.00 363.00 508.00 92.00 re f Q
+q 0.780 0.850 0.920 RG 0.7 w 52.00 363.00 508.00 92.00 re S Q
+BT /F2 8.5 Tf 0.075 0.140 0.250 rg 1 0 0 1 64.00 438.00 Tm (Suggested publication checklist) Tj ET
+BT /F1 8.1 Tf 0.120 0.160 0.220 rg 1 0 0 1 64.00 418.00 Tm (1. Review the source files and README in the working copy.) Tj ET
+BT /F1 8.1 Tf 0.120 0.160 0.220 rg 1 0 0 1 64.00 402.00 Tm (2. Add the source folder and final report to the repository.) Tj ET
+BT /F1 8.1 Tf 0.120 0.160 0.220 rg 1 0 0 1 64.00 386.00 Tm (3. Commit and push, then verify the files and commit history online.) Tj ET
+q 0.820 0.850 0.890 RG 0.60 w 48.00 42.00 m 564.00 42.00 l S Q
+BT /F1 7.3 Tf 0.400 0.460 0.550 rg 1 0 0 1 48.00 26.00 Tm (Amol Rangrao Patil  |  Academic year 2025-26) Tj ET
+BT /F1 7.3 Tf 0.400 0.460 0.550 rg 1 0 0 1 523.00 26.00 Tm (06 / 08) Tj ET
+endstream
+endobj
+15 0 obj
+<< /Type /Page /Parent 20 /MediaBox [0 0 612 792] /Resources << /Font << /F1 1 0 R /F2 2 0 R /F3 3 0 R >> >> /Contents 14 0 R >>
+endobj
+16 0 obj
+<< /Length 7525 >>
+stream
+q 0.975 0.982 0.992 rg 0 0 612 792 re f Q
+q 0.075 0.140 0.250 rg 0.00 770.00 612.00 22.00 re f Q
+BT /F2 8 Tf 1.000 1.000 1.000 rg 1 0 0 1 48.00 778.00 Tm (PPS  /  SELF-LEARNING MODULE) Tj ET
+BT /F1 7.4 Tf 0.790 0.860 0.940 rg 1 0 0 1 414.00 778.00 Tm (SUBMISSION REPORT) Tj ET
+BT /F2 21 Tf 0.075 0.140 0.250 rg 1 0 0 1 48.00 738.00 Tm (Assignment 5 | Commented code) Tj ET
+BT /F1 9 Tf 0.350 0.420 0.520 rg 1 0 0 1 49.00 718.00 Tm (Complete submitted source; long comment lines are visually wrapped to fit the page.) Tj ET
+q 0.130 0.450 0.690 RG 1.20 w 48.00 705.00 m 564.00 705.00 l S Q
+BT /F2 8.6 Tf 0.350 0.420 0.520 rg 1 0 0 1 52.00 684.00 Tm (Source: PPS_C_Programs/assignment5.c) Tj ET
+q 0.945 0.957 0.973 rg 48.00 194.50 516.00 479.50 re f Q
+q 0.830 0.870 0.910 RG 0.7 w 48.00 194.50 516.00 479.50 re S Q
+BT /F3 6.0 Tf 0.120 0.180 0.250 rg 1 0 0 1 55.00 661.00 Tm (#include <stdio.h>   // Standard Input/Output library: printf, scanf, fopen, fprintf, fgets, fclose) Tj ET
+BT /F3 6.0 Tf 0.120 0.180 0.250 rg 1 0 0 1 55.00 647.70 Tm (int main\(\) {) Tj ET
+BT /F3 6.0 Tf 0.120 0.180 0.250 rg 1 0 0 1 55.00 641.05 Tm (    int n = 3;               // Total number of students whose records we will store) Tj ET
+BT /F3 6.0 Tf 0.120 0.180 0.250 rg 1 0 0 1 55.00 634.40 Tm (    int rollNo;              // Variable to hold one student's roll number) Tj ET
+BT /F3 6.0 Tf 0.120 0.180 0.250 rg 1 0 0 1 55.00 627.75 Tm (    char name[50];           // Character array \(string\) to hold one student's name) Tj ET
+BT /F3 6.0 Tf 0.120 0.180 0.250 rg 1 0 0 1 55.00 621.10 Tm (    float marks;             // Variable to hold one student's marks \(decimal value\)) Tj ET
+BT /F3 6.0 Tf 0.120 0.180 0.250 rg 1 0 0 1 55.00 607.80 Tm (    // ---------- STEP 1: WRITE MULTIPLE RECORDS TO A FILE ----------) Tj ET
+BT /F3 6.0 Tf 0.120 0.180 0.250 rg 1 0 0 1 55.00 594.50 Tm (    // fopen\(\) opens/creates a file. "w" = write mode \(creates new file or erases old content\).) Tj ET
+BT /F3 6.0 Tf 0.120 0.180 0.250 rg 1 0 0 1 55.00 587.85 Tm (    // It returns a FILE pointer which we use to refer to the file later.) Tj ET
+BT /F3 6.0 Tf 0.120 0.180 0.250 rg 1 0 0 1 55.00 581.20 Tm (    FILE *file = fopen\("class_records.txt", "w"\);) Tj ET
+BT /F3 6.0 Tf 0.120 0.180 0.250 rg 1 0 0 1 55.00 567.90 Tm (    // If fopen fails, it returns NULL. Always check this to avoid crashes.) Tj ET
+BT /F3 6.0 Tf 0.120 0.180 0.250 rg 1 0 0 1 55.00 561.25 Tm (    if \(file == NULL\) {) Tj ET
+BT /F3 6.0 Tf 0.120 0.180 0.250 rg 1 0 0 1 55.00 554.60 Tm (        printf\("Error opening file for writing!\\n"\);) Tj ET
+BT /F3 6.0 Tf 0.120 0.180 0.250 rg 1 0 0 1 55.00 547.95 Tm (        return 1;            // Exit the program with an error code) Tj ET
+BT /F3 6.0 Tf 0.120 0.180 0.250 rg 1 0 0 1 55.00 541.30 Tm (    }) Tj ET
+BT /F3 6.0 Tf 0.120 0.180 0.250 rg 1 0 0 1 55.00 528.00 Tm (    printf\("--- Enter Details for %d Students ---\\n", n\);) Tj ET
+BT /F3 6.0 Tf 0.120 0.180 0.250 rg 1 0 0 1 55.00 514.70 Tm (    // A for loop repeats the input/save steps once for each student \(i = 0, 1, 2\)) Tj ET
+BT /F3 6.0 Tf 0.120 0.180 0.250 rg 1 0 0 1 55.00 508.05 Tm (    for \(int i = 0; i < n; i++\) {) Tj ET
+BT /F3 6.0 Tf 0.120 0.180 0.250 rg 1 0 0 1 55.00 501.40 Tm (        printf\("\\nStudent %d:\\n", i + 1\);      // i + 1 so the user sees 1, 2, 3 \(not 0, 1, 2\)) Tj ET
+BT /F3 6.0 Tf 0.120 0.180 0.250 rg 1 0 0 1 55.00 488.10 Tm (        printf\("Enter Roll Number: "\);) Tj ET
+BT /F3 6.0 Tf 0.120 0.180 0.250 rg 1 0 0 1 55.00 481.45 Tm (        scanf\("%d", &rollNo\);                  // %d reads an integer; & gives the variable's address) Tj ET
+BT /F3 6.0 Tf 0.120 0.180 0.250 rg 1 0 0 1 55.00 468.15 Tm (        printf\("Enter Name: "\);) Tj ET
+BT /F3 6.0 Tf 0.120 0.180 0.250 rg 1 0 0 1 55.00 461.50 Tm (        scanf\("%49s", name\);                   // %s reads a word \(no spaces\); 49 prevents overflow) Tj ET
+BT /F3 6.0 Tf 0.120 0.180 0.250 rg 1 0 0 1 55.00 448.20 Tm (        printf\("Enter Marks: "\);) Tj ET
+BT /F3 6.0 Tf 0.120 0.180 0.250 rg 1 0 0 1 55.00 441.55 Tm (        scanf\("%f", &marks\);                   // %f reads a decimal \(float\) number) Tj ET
+BT /F3 6.0 Tf 0.120 0.180 0.250 rg 1 0 0 1 55.00 428.25 Tm (        // fprintf\(\) works like printf\(\) but writes into the file instead of the screen.) Tj ET
+BT /F3 6.0 Tf 0.120 0.180 0.250 rg 1 0 0 1 55.00 421.60 Tm (        // Each call adds one new line \(\\n\) to the file.) Tj ET
+BT /F3 6.0 Tf 0.120 0.180 0.250 rg 1 0 0 1 55.00 414.95 Tm (        fprintf\(file, "Roll: %d | Name: %s | Marks: %.2f\\n", rollNo, name, marks\);) Tj ET
+BT /F3 6.0 Tf 0.120 0.180 0.250 rg 1 0 0 1 55.00 408.30 Tm (    }) Tj ET
+BT /F3 6.0 Tf 0.120 0.180 0.250 rg 1 0 0 1 55.00 395.00 Tm (    // fclose\(\) saves and closes the file. Every fopen\(\) needs a matching fclose\(\).) Tj ET
+BT /F3 6.0 Tf 0.120 0.180 0.250 rg 1 0 0 1 55.00 388.35 Tm (    fclose\(file\);) Tj ET
+BT /F3 6.0 Tf 0.120 0.180 0.250 rg 1 0 0 1 55.00 381.70 Tm (    printf\("\\nAll %d records successfully written to 'class_records.txt'!\\n\\n", n\);) Tj ET
+BT /F3 6.0 Tf 0.120 0.180 0.250 rg 1 0 0 1 55.00 368.40 Tm (    // ---------- STEP 2: READ ALL RECORDS BACK FROM THE FILE ----------) Tj ET
+BT /F3 6.0 Tf 0.120 0.180 0.250 rg 1 0 0 1 55.00 355.10 Tm (    // Reopen the same file, this time in read mode \("r"\)) Tj ET
+BT /F3 6.0 Tf 0.120 0.180 0.250 rg 1 0 0 1 55.00 348.45 Tm (    file = fopen\("class_records.txt", "r"\);) Tj ET
+BT /F3 6.0 Tf 0.120 0.180 0.250 rg 1 0 0 1 55.00 335.15 Tm (    // Check again that the file opened successfully) Tj ET
+BT /F3 6.0 Tf 0.120 0.180 0.250 rg 1 0 0 1 55.00 328.50 Tm (    if \(file == NULL\) {) Tj ET
+BT /F3 6.0 Tf 0.120 0.180 0.250 rg 1 0 0 1 55.00 321.85 Tm (        printf\("Error opening file for reading!\\n"\);) Tj ET
+BT /F3 6.0 Tf 0.120 0.180 0.250 rg 1 0 0 1 55.00 315.20 Tm (        return 1;) Tj ET
+BT /F3 6.0 Tf 0.120 0.180 0.250 rg 1 0 0 1 55.00 308.55 Tm (    }) Tj ET
+BT /F3 6.0 Tf 0.120 0.180 0.250 rg 1 0 0 1 55.00 295.25 Tm (    printf\("--- Reading Records from class_records.txt ---\\n"\);) Tj ET
+BT /F3 6.0 Tf 0.120 0.180 0.250 rg 1 0 0 1 55.00 281.95 Tm (    char buffer[150];        // Temporary storage for one line of text read from the file) Tj ET
+BT /F3 6.0 Tf 0.120 0.180 0.250 rg 1 0 0 1 55.00 268.65 Tm (    // fgets\(\) reads one line at a time into buffer.) Tj ET
+BT /F3 6.0 Tf 0.120 0.180 0.250 rg 1 0 0 1 55.00 262.00 Tm (    // At the end of the file it returns NULL, which stops the while loop.) Tj ET
+BT /F3 6.0 Tf 0.120 0.180 0.250 rg 1 0 0 1 55.00 255.35 Tm (    while \(fgets\(buffer, sizeof\(buffer\), file\) != NULL\) {) Tj ET
+BT /F3 6.0 Tf 0.120 0.180 0.250 rg 1 0 0 1 55.00 248.70 Tm (        printf\("%s", buffer\);   // Print the line exactly as read \(it already contains \\n\)) Tj ET
+BT /F3 6.0 Tf 0.120 0.180 0.250 rg 1 0 0 1 55.00 242.05 Tm (    }) Tj ET
+BT /F3 6.0 Tf 0.120 0.180 0.250 rg 1 0 0 1 55.00 228.75 Tm (    // Close the file again once reading is finished) Tj ET
+BT /F3 6.0 Tf 0.120 0.180 0.250 rg 1 0 0 1 55.00 222.10 Tm (    fclose\(file\);) Tj ET
+BT /F3 6.0 Tf 0.120 0.180 0.250 rg 1 0 0 1 55.00 208.80 Tm (    return 0;                // 0 means the program finished successfully) Tj ET
+BT /F3 6.0 Tf 0.120 0.180 0.250 rg 1 0 0 1 55.00 202.15 Tm (}) Tj ET
+q 0.820 0.850 0.890 RG 0.60 w 48.00 42.00 m 564.00 42.00 l S Q
+BT /F1 7.3 Tf 0.400 0.460 0.550 rg 1 0 0 1 48.00 26.00 Tm (Amol Rangrao Patil  |  Academic year 2025-26) Tj ET
+BT /F1 7.3 Tf 0.400 0.460 0.550 rg 1 0 0 1 523.00 26.00 Tm (07 / 08) Tj ET
+endstream
+endobj
+17 0 obj
+<< /Type /Page /Parent 20 /MediaBox [0 0 612 792] /Resources << /Font << /F1 1 0 R /F2 2 0 R /F3 3 0 R >> >> /Contents 16 0 R >>
+endobj
+18 0 obj
+<< /Length 3800 >>
+stream
+q 0.975 0.982 0.992 rg 0 0 612 792 re f Q
+q 0.075 0.140 0.250 rg 0.00 770.00 612.00 22.00 re f Q
+BT /F2 8 Tf 1.000 1.000 1.000 rg 1 0 0 1 48.00 778.00 Tm (PPS  /  SELF-LEARNING MODULE) Tj ET
+BT /F1 7.4 Tf 0.790 0.860 0.940 rg 1 0 0 1 414.00 778.00 Tm (SUBMISSION REPORT) Tj ET
+BT /F2 21 Tf 0.075 0.140 0.250 rg 1 0 0 1 48.00 738.00 Tm (Assignment 5 | Output and reflection) Tj ET
+BT /F1 9 Tf 0.350 0.420 0.520 rg 1 0 0 1 49.00 718.00 Tm (The executed program is the commented version shown on page 7.) Tj ET
+q 0.130 0.450 0.690 RG 1.20 w 48.00 705.00 m 564.00 705.00 l S Q
+BT /F1 8.5 Tf 0.160 0.200 0.270 rg 1 0 0 1 52.00 681.00 Tm (Test data: 57 / Amol / 85.5, then sample records Student2 / 78 and Student3 / 92.5. The last) Tj ET
+BT /F1 8.5 Tf 0.160 0.200 0.270 rg 1 0 0 1 52.00 669.50 Tm (two records are test fixtures only.) Tj ET
+BT /F2 11.2 Tf 0.075 0.140 0.250 rg 1 0 0 1 52.00 653.00 Tm (Captured program output) Tj ET
+q 0.945 0.957 0.973 rg 52.00 501.00 516.00 135.00 re f Q
+q 0.830 0.870 0.910 RG 0.7 w 52.00 501.00 516.00 135.00 re S Q
+BT /F3 7.0 Tf 0.120 0.180 0.250 rg 1 0 0 1 60.00 621.00 Tm (--- Enter Details for 3 Students ---) Tj ET
+BT /F3 7.0 Tf 0.120 0.180 0.250 rg 1 0 0 1 60.00 604.00 Tm (Student 1:) Tj ET
+BT /F3 7.0 Tf 0.120 0.180 0.250 rg 1 0 0 1 60.00 595.50 Tm (Enter Roll Number: Enter Name: Enter Marks: ) Tj ET
+BT /F3 7.0 Tf 0.120 0.180 0.250 rg 1 0 0 1 60.00 587.00 Tm (Student 2:) Tj ET
+BT /F3 7.0 Tf 0.120 0.180 0.250 rg 1 0 0 1 60.00 578.50 Tm (Enter Roll Number: Enter Name: Enter Marks: ) Tj ET
+BT /F3 7.0 Tf 0.120 0.180 0.250 rg 1 0 0 1 60.00 570.00 Tm (Student 3:) Tj ET
+BT /F3 7.0 Tf 0.120 0.180 0.250 rg 1 0 0 1 60.00 561.50 Tm (Enter Roll Number: Enter Name: Enter Marks: ) Tj ET
+BT /F3 7.0 Tf 0.120 0.180 0.250 rg 1 0 0 1 60.00 553.00 Tm (All 3 records successfully written to 'class_records.txt'!) Tj ET
+BT /F3 7.0 Tf 0.120 0.180 0.250 rg 1 0 0 1 60.00 536.00 Tm (--- Reading Records from class_records.txt ---) Tj ET
+BT /F3 7.0 Tf 0.120 0.180 0.250 rg 1 0 0 1 60.00 527.50 Tm (Roll: 57 | Name: Amol | Marks: 85.50) Tj ET
+BT /F3 7.0 Tf 0.120 0.180 0.250 rg 1 0 0 1 60.00 519.00 Tm (Roll: 58 | Name: Student2 | Marks: 78.00) Tj ET
+BT /F3 7.0 Tf 0.120 0.180 0.250 rg 1 0 0 1 60.00 510.50 Tm (Roll: 59 | Name: Student3 | Marks: 92.50) Tj ET
+BT /F2 11.2 Tf 0.075 0.140 0.250 rg 1 0 0 1 52.00 486.00 Tm (AI prompt) Tj ET
+BT /F1 9 Tf 0.160 0.200 0.270 rg 1 0 0 1 58.00 469.00 Tm (The original prompt was not available \(reported as none/unknown\). No verbatim prompt is) Tj ET
+BT /F1 9 Tf 0.160 0.200 0.270 rg 1 0 0 1 58.00 456.00 Tm (claimed in this report.) Tj ET
+BT /F2 11.2 Tf 0.075 0.140 0.250 rg 1 0 0 1 52.00 436.00 Tm (Reflection - sample draft for review) Tj ET
+BT /F1 8.7 Tf 0.160 0.200 0.270 rg 1 0 0 1 58.00 419.00 Tm (This is a clearly labeled sample, not a statement of the student's personal) Tj ET
+BT /F1 8.7 Tf 0.160 0.200 0.270 rg 1 0 0 1 58.00 407.00 Tm (experience. Replace or edit it before submission: "I learned how to open, write,) Tj ET
+BT /F1 8.7 Tf 0.160 0.200 0.270 rg 1 0 0 1 58.00 395.00 Tm (read, and close a text file in C. Working with several records helped me understand) Tj ET
+BT /F1 8.7 Tf 0.160 0.200 0.270 rg 1 0 0 1 58.00 383.00 Tm (how a loop can collect repeated input and how formatted output keeps each record) Tj ET
+BT /F1 8.7 Tf 0.160 0.200 0.270 rg 1 0 0 1 58.00 371.00 Tm (readable. I also learned to check whether a file opened successfully and to verify) Tj ET
+BT /F1 8.7 Tf 0.160 0.200 0.270 rg 1 0 0 1 58.00 359.00 Tm (the saved data by reading it back.") Tj ET
+q 0.820 0.850 0.890 RG 0.60 w 48.00 42.00 m 564.00 42.00 l S Q
+BT /F1 7.3 Tf 0.400 0.460 0.550 rg 1 0 0 1 48.00 26.00 Tm (Amol Rangrao Patil  |  Academic year 2025-26) Tj ET
+BT /F1 7.3 Tf 0.400 0.460 0.550 rg 1 0 0 1 523.00 26.00 Tm (08 / 08) Tj ET
+endstream
+endobj
+19 0 obj
+<< /Type /Page /Parent 20 /MediaBox [0 0 612 792] /Resources << /Font << /F1 1 0 R /F2 2 0 R /F3 3 0 R >> >> /Contents 18 0 R >>
+endobj
+20 0 obj
+<< /Type /Pages /Kids [5 0 R 7 0 R 9 0 R 11 0 R 13 0 R 15 0 R 17 0 R 19 0 R] /Count 8 >>
+endobj
+21 0 obj
+<< /Type /Catalog /Pages 20 0 R >>
+endobj
+xref
+0 22
+0000000000 65535 f 
+0000000015 00000 n 
+0000000085 00000 n 
+0000000160 00000 n 
+0000000228 00000 n 
+0000003188 00000 n 
+0000003331 00000 n 
+0000006695 00000 n 
+0000006838 00000 n 
+0000013701 00000 n 
+0000013844 00000 n 
+0000019204 00000 n 
+0000019349 00000 n 
+0000026143 00000 n 
+0000026288 00000 n 
+0000029411 00000 n 
+0000029556 00000 n 
+0000037134 00000 n 
+0000037279 00000 n 
+0000041132 00000 n 
+0000041277 00000 n 
+0000041382 00000 n 
+trailer
+<< /Size 22 /Root 21 0 R >>
+startxref
+41433
+%%EOF
