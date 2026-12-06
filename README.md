@@ -2,14 +2,16 @@
 
 # <span style="color:#2563EB">Programming Through Problem Solving</span>
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=18&pause=1400&color=2563EB&center=true&vCenter=true&width=720&height=42&lines=C+Programming+%26+Problem+Solving;AI-Assisted+Debugging;File+Handling+in+C;PPS+Self-Learning" alt="Animated PPS topics" />
-
 ## 💻 PPS Self-Learning Module
+
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=18&pause=1400&color=2563EB&center=true&vCenter=true&width=760&height=42&lines=Syntax+%26+Logic+Error+Fixes;File+Read+%26+Write;Loop-Based+Record+Handling;Compile+%26+Run+C+Programs" alt="Animated assignment work: debugging, file operations, loops, compiling and running" />
 
 [![Language](https://img.shields.io/badge/Language-C-A8B9CC?style=for-the-badge&logo=c&logoColor=white)](https://en.wikipedia.org/wiki/C_(programming_language))
 [![Compiler](https://img.shields.io/badge/Compiler-GCC-4EAA25?style=for-the-badge&logo=gnu&logoColor=white)](https://gcc.gnu.org/)
 [![Git](https://img.shields.io/badge/Tool-Git-F05032?style=for-the-badge&logo=git&logoColor=white)](https://git-scm.com/)
 [![GitHub](https://img.shields.io/badge/Platform-GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/amol-rangrao-patil/PPS-Self-Learning)
+
+## 🧑‍🎓 Student Details
 
 <table align="center">
   <tr><th align="left">STUDENT</th><td>Amol Rangrao Patil</td></tr>
