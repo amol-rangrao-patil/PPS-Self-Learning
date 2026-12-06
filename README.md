@@ -12,8 +12,7 @@
 [![GitHub](https://img.shields.io/badge/Platform-GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/amol-rangrao-patil/PPS-Self-Learning)
 
 ## 🧑‍🎓 Student Details
-
-<table align="left">
+<table align="center">
   <tr><th align="left">STUDENT</th><td>Amol Rangrao Patil</td></tr>
   <tr><th align="left">ROLL NUMBER / PRN</th><td>57</td></tr>
   <tr><th align="left">BRANCH</th><td>Computer Science and Engineering (Data Science)</td></tr>
