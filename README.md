@@ -1,5 +1,3 @@
-<div style="border: 3px solid #2563EB; border-radius: 12px; padding: 18px;">
-
 <div align="center">
 
 # <span style="color:#2563EB">Programming Through Problem Solving</span>
@@ -25,6 +23,16 @@
 </table>
 
 </div>
+
+---
+
+<div align="center">
+
+[![Open Bordered Project Page](https://img.shields.io/badge/OPEN-Double--Border%20Project%20Page-1D4ED8?style=for-the-badge)](readme-design/index.html)
+
+</div>
+
+> **To view it as a website:** Open [`readme-design/index.html`](readme-design/index.html) locally, or enable GitHub Pages in **Settings → Pages** and use the `/readme-design/` path.
 
 ---
 
@@ -222,7 +230,5 @@ Open the required `.c` file in **Dev-C++**, then select **Execute → Compile & 
 [![Open Repository](https://img.shields.io/badge/OPEN-PPS--Self--Learning-2563EB?style=for-the-badge&logo=github&logoColor=white)](https://github.com/amol-rangrao-patil/PPS-Self-Learning)
 
 <img src="https://capsule-render.vercel.app/api?type=waving&height=120&section=footer&color=0:2563EB,100:7C3AED" alt="Footer" />
-
-</div>
 
 </div>
