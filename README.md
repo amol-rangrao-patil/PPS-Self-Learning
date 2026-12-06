@@ -1,83 +1,169 @@
-# 🎓 PPS Self-Learning Module
+# Programming for Problem Solving
 
-### ✨ Learn • 💻 Build • 🧪 Test • 📄 Document
+**PPS Self-Learning Module**
 
-![Language: C](https://img.shields.io/badge/Language-C-00599C?logo=c&logoColor=white)
-![PPS module](https://img.shields.io/badge/Module-PPS%20Self--Learning-6C3EB5)
-![Academic year](https://img.shields.io/badge/Academic%20Year-2025--26-2E8B57)
-![Assignments](https://img.shields.io/badge/Assignments-1--5-F59E0B)
-![Compilers](https://img.shields.io/badge/Compiler-GCC%20%7C%20Clang-007ACC)
+![C](https://img.shields.io/badge/Language-C-blue)
+![GCC](https://img.shields.io/badge/Compiler-GCC-green)
+![Assignments](https://img.shields.io/badge/Assignments-1--5-orange)
+![Status](https://img.shields.io/badge/Status-Submitted-brightgreen)
 
-Programs and submission materials for the Programming for Problem Solving (PPS) self-learning module.
+---
 
-## 🧑‍🎓 Student details
+## Student Information
 
 | Field | Details |
-|---|---|
-| Name | Amol Rangrao Patil |
-| Roll number / PRN | 57 |
-| Branch | Computer Science and Engineering (Data Science) |
-| Division / batch | F3 |
-| Academic year | 2025-26 |
-| GitHub repository | [amol-rangrao-patil/PPS-Self-Learning](https://github.com/amol-rangrao-patil/PPS-Self-Learning) |
+| :--- | :--- |
+| **Student Name** | Amol Rangrao Patil |
+| **Roll Number / PRN** | 57 |
+| **Branch** | CSE (Data Science) |
+| **Division / Batch** | F3 |
+| **Academic Year** | 2025-26 |
 
-## 📚 Contents
+---
 
-| Assignment | Source file(s) | What it demonstrates |
-|---|---|---|
-| 🛠️ 1 - AI-assisted debugging | [`assignment1_a.c`](PPS_C_Programs/assignment1_a.c), [`assignment1_b.c`](PPS_C_Programs/assignment1_b.c), [`assignment1_c.c`](PPS_C_Programs/assignment1_c.c) | Correcting a missing semicolon and `scanf` argument, using a comparison in an `if` condition, and fixing a countdown loop |
-| 📁 2 - Basic file I/O | [`assignment2.c`](PPS_C_Programs/assignment2.c) | Saving one student's details to `student.txt` and reading them back |
-| 🧾 3 - Multiple student records | [`assignment3.c`](PPS_C_Programs/assignment3.c) | Writing and reading three student records in `class_records.txt` |
-| 🌐 4 - Repository and README | This README | Documenting the project, student details, source files, and build/run steps |
-| 💬 5 - Code documentation | [`assignment5.c`](PPS_C_Programs/assignment5.c) | Explaining the multiple-record file I/O program with inline comments |
+## Project Description
 
-## ✅ Requirements
+This repository contains C programs for the **PPS Self-Learning Module**. It includes AI-assisted debugging, file handling, multiple student records, GitHub documentation, and AI-documented code.
 
-- A C compiler that supports C99 or later, such as GCC or Clang
-- A terminal (PowerShell on Windows, or a shell on macOS/Linux)
+---
 
-## ⚙️ Build and run
+## Assignments
 
-Run commands from the repository root. Replace `gcc` with `clang` if that is the compiler installed on your system.
+| No. | Assignment | File | Description |
+| :---: | :--- | :--- | :--- |
+| 1 | AI Debugging | `assignment1_a.c`, `assignment1_b.c`, `assignment1_c.c` | Debugging syntax, logical, and infinite-loop errors |
+| 2 | Basic File I/O | `assignment2.c` | Write and read student details in `student.txt` |
+| 3 | Multiple Records | `assignment3.c` | Store and read three student records |
+| 4 | GitHub Repository | `README.md` | Project documentation and version control |
+| 5 | AI Comments | `assignment5.c` | AI-assisted comments for the file-handling program |
 
-### 🛠️ Assignment 1
+---
+
+## Assignment 1: AI-Assisted Debugging
+
+### Corrections
+
+| Program | Original Error | Correction |
+| :--- | :--- | :--- |
+| `assignment1_a.c` | Missing semicolon; missing `&` in `scanf` | Added `;` and `&age` |
+| `assignment1_b.c` | Incorrect assignment/comparison logic | Used `marks >= 40` |
+| `assignment1_c.c` | Infinite loop caused by `count++` | Used `count--` |
+
+---
+
+## Assignment 2: Basic File I/O
+
+**Source:** `assignment2.c`
+
+The program accepts a roll number and name, writes the details to `student.txt`, and reads the file again.
+
+**File operations:**
+
+- `"w"` - create or overwrite `student.txt`
+- `fprintf()` - write data to the file
+- `"r"` - open `student.txt` for reading
+- `fgets()` - read each line
+- `fclose()` - close the file
+
+---
+
+## Assignment 3: Multiple Records
+
+**Source:** `assignment3.c`
+
+The program accepts details for three students and stores each record in `class_records.txt`.
+
+**Output format:**
+
+```text
+Roll: 1 | Name: Amol | Marks: 85.00
+Roll: 2 | Name: Sagar | Marks: 78.00
+Roll: 3 | Name: Priya | Marks: 92.00
+```
+
+---
+
+## Assignment 5: AI-Documented Code
+
+**Source:** `assignment5.c`
+
+This file contains the multiple-record program with clear comments explaining declarations, file opening, input, writing, reading, and closing operations.
+
+---
+
+## How to Compile and Run
+
+Open a terminal in the repository folder.
+
+### Assignment 1
 
 ```powershell
-gcc .\PPS_C_Programs\assignment1_a.c -o assignment1_a.exe
+gcc .\assignment1_a.c -o assignment1_a.exe
 .\assignment1_a.exe
 
-gcc .\PPS_C_Programs\assignment1_b.c -o assignment1_b.exe
+gcc .\assignment1_b.c -o assignment1_b.exe
 .\assignment1_b.exe
 
-gcc .\PPS_C_Programs\assignment1_c.c -o assignment1_c.exe
+gcc .\assignment1_c.c -o assignment1_c.exe
 .\assignment1_c.exe
 ```
 
-### 📁 Assignment 2
+### Assignment 2
 
 ```powershell
-gcc .\PPS_C_Programs\assignment2.c -o assignment2.exe
+gcc .\assignment2.c -o assignment2.exe
 .\assignment2.exe
 ```
 
-Enter an integer roll number and a one-word name when prompted. The program creates or overwrites `student.txt` in the current directory.
+Enter an integer roll number and a name without spaces.
 
-### 🧾 Assignments 3 and 5
+### Assignments 3 and 5
 
 ```powershell
-gcc .\PPS_C_Programs\assignment3.c -o assignment3.exe
+gcc .\assignment3.c -o assignment3.exe
 .\assignment3.exe
 
-gcc .\PPS_C_Programs\assignment5.c -o assignment5.exe
+gcc .\assignment5.c -o assignment5.exe
 .\assignment5.exe
 ```
 
-Both programs ask for a roll number, one-word name, and marks for three students, then create or overwrite `class_records.txt` in the current directory. Assignment 5 is the commented version of the same exercise.
+Enter details for three students:
 
-## 📌 Notes
+1. Roll number
+2. Name
+3. Marks
 
-- ⚠️ The file-writing programs use write mode (`"w"`), so each run replaces the previous output file.
-- Names are read as single words, matching the `%s` input format in the C programs.
-- Run the programs in a directory where you have permission to create the output text files.
-- 📄 The PDF submission is [`PPS_Submission_Report.pdf`](PPS_Submission_Report.pdf), and the matching Word report is [`PPS_Submission_Report.docx`](PPS_Submission_Report.docx).
-- 🧪 Report transcripts are based on local program runs. The report distinguishes the published GitHub state from files present only in the working copy.
+---
+
+## Repository Files
+
+| File | Purpose |
+| :--- | :--- |
+| `assignment1_a.c` | Syntax correction |
+| `assignment1_b.c` | Logical correction |
+| `assignment1_c.c` | Loop correction |
+| `assignment2.c` | Basic file I/O |
+| `assignment3.c` | Multiple student records |
+| `assignment5.c` | Commented file I/O program |
+| `student.txt` | Student details generated by Assignment 2 |
+| `class_records.txt` | Three records generated by Assignments 3 and 5 |
+| `PPS_Submission_Report.pdf` | Final submission report |
+
+---
+
+## Important Notes
+
+> **Write Mode:** `"w"` removes existing file content before writing.
+
+> **Read Mode:** `"r"` opens a file for reading.
+
+- Use `%d` for integer input.
+- Use `&` with `scanf()` for integer and float variables.
+- Use `fclose()` after every file operation.
+- Enter names without spaces because `scanf("%49s", name)` reads one word.
+
+---
+
+## Repository
+
+**GitHub:** [amol-rangrao-patil/PPS-Self-Learning](https://github.com/amol-rangrao-patil/PPS-Self-Learning)
