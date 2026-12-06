@@ -13,7 +13,7 @@
 
 ## 🧑‍🎓 Student Details
 
-<table align="center">
+<table align="left">
   <tr><th align="left">STUDENT</th><td>Amol Rangrao Patil</td></tr>
   <tr><th align="left">ROLL NUMBER / PRN</th><td>57</td></tr>
   <tr><th align="left">BRANCH</th><td>Computer Science and Engineering (Data Science)</td></tr>
