@@ -7,7 +7,7 @@ int main() {
     char name[50];
     float marks;
 
-    /* "w" creates the file and removes old records before writing. */
+    /* "w" creates the file and remove's old records before writing. */
     FILE *file = fopen("class_records.txt", "w");
     if (file == NULL) {
         printf("Error opening file for writing!\n");
