@@ -2,14 +2,23 @@
 
 # <span style="color:#2563EB">Programming Through Problem Solving</span>
 
+<table align="center">
+  <tr><th align="left">STUDENT</th><td>Amol Rangrao Patil</td></tr>
+  <tr><th align="left">ROLL NUMBER / PRN</th><td>57</td></tr>
+  <tr><th align="left">BRANCH</th><td>Computer Science and Engineering (Data Science)</td></tr>
+  <tr><th align="left">DIVISION / BATCH</th><td>F3</td></tr>
+  <tr><th align="left">ACADEMIC YEAR</th><td>2025-26</td></tr>
+  <tr><th align="left">REPOSITORY</th><td><a href="https://github.com/amol-rangrao-patil/PPS-Self-Learning">github.com/amol-rangrao-patil/PPS-Self-Learning</a></td></tr>
+</table>
+
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=18&pause=1400&color=2563EB&center=true&vCenter=true&width=720&height=42&lines=C+Programming+%26+Problem+Solving;AI-Assisted+Debugging;File+Handling+in+C;PPS+Self-Learning" alt="Animated PPS topics" />
+
 ## 💻 PPS Self-Learning Module
 
 [![Language](https://img.shields.io/badge/Language-C-A8B9CC?style=for-the-badge&logo=c&logoColor=white)](https://en.wikipedia.org/wiki/C_(programming_language))
 [![Compiler](https://img.shields.io/badge/Compiler-GCC-4EAA25?style=for-the-badge&logo=gnu&logoColor=white)](https://gcc.gnu.org/)
 [![Git](https://img.shields.io/badge/Tool-Git-F05032?style=for-the-badge&logo=git&logoColor=white)](https://git-scm.com/)
 [![GitHub](https://img.shields.io/badge/Platform-GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/amol-rangrao-patil/PPS-Self-Learning)
-
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=22&pause=1000&color=2563EB&center=true&vCenter=true&width=760&lines=AI-Assisted+Debugging;C+File+Handling;GitHub+Version+Control;PPS+Assignments+1+to+5" alt="PPS topics" />
 
 </div>
 
