@@ -215,9 +215,17 @@ Open the required `.c` file in **Dev-C++**, then select **Execute → Compile & 
 
 <div align="center">
 
-## 🌐 Repository
+## <span style="color:#2563EB">🤝 Connect With Me</span>
 
-[![Open Repository](https://img.shields.io/badge/OPEN-PPS--Self--Learning-2563EB?style=for-the-badge&logo=github&logoColor=white)](https://github.com/amol-rangrao-patil/PPS-Self-Learning)
+<a href="https://www.linkedin.com/in/amol-rangrao-patil/">
+  <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+</a>
+<a href="https://www.instagram.com/amol_insta_now">
+  <img src="https://img.shields.io/badge/Instagram-Follow-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" />
+</a>
+<a href="https://github.com/amol-rangrao-patil">
+  <img src="https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
+</a>
 
 <img src="https://capsule-render.vercel.app/api?type=waving&height=120&section=footer&color=0:2563EB,100:7C3AED" alt="Footer" />
 
