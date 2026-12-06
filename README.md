@@ -42,7 +42,7 @@ It covers:
 - GitHub repository management
 - AI-generated code comments
 
-**Repository:** [PPS-Self-Learning](https://github.com/amol-rangrao-patil/PPS-Self-Learning)
+**Repository : ** [PPS-Self-Learning](https://github.com/amol-rangrao-patil/PPS-Self-Learning)
 
 ---
 
