@@ -5,7 +5,7 @@ Problem: Read age and print it.
 Error: Missing semicolon after int age and missing & before age in scanf.
 */
 int main() {
-    /* Error fixed: semicolon added. */
+    /* Error fixed : semicolon added. */
     int age;
 
     printf("Enter your age: ");
