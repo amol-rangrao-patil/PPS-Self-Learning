@@ -11,14 +11,18 @@
 [![Git](https://img.shields.io/badge/Tool-Git-F05032?style=for-the-badge&logo=git&logoColor=white)](https://git-scm.com/)
 [![GitHub](https://img.shields.io/badge/Platform-GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/amol-rangrao-patil/PPS-Self-Learning)
 
-## 🧑‍🎓 Student Details
-<table align="center">
-  <tr><th align="left">STUDENT</th><td>Amol Rangrao Patil</td></tr>
-  <tr><th align="left">ROLL NUMBER / PRN</th><td>57</td></tr>
-  <tr><th align="left">BRANCH</th><td>Computer Science and Engineering (Data Science)</td></tr>
-  <tr><th align="left">DIVISION / BATCH</th><td>F3</td></tr>
-  <tr><th align="left">ACADEMIC YEAR</th><td>2026-27</td></tr>
-  <tr><th align="left">REPOSITORY</th><td><a href="https://github.com/amol-rangrao-patil/PPS-Self-Learning">github.com/amol-rangrao-patil/PPS-Self-Learning</a></td></tr>
+</div>
+
+<div align="left">
+
+## <span style="color:#2563EB">🧑‍🎓 Student Details</span>
+<table width="100%" cellpadding="8" cellspacing="0">
+  <tr><th align="left"><span style="color:#2563EB">STUDENT</span></th><td>Amol Rangrao Patil</td></tr>
+  <tr><th align="left"><span style="color:#2563EB">ROLL NUMBER / PRN</span></th><td>57</td></tr>
+  <tr><th align="left"><span style="color:#2563EB">BRANCH</span></th><td>Computer Science and Engineering (Data Science)</td></tr>
+  <tr><th align="left"><span style="color:#2563EB">DIVISION / BATCH</span></th><td>F3</td></tr>
+  <tr><th align="left"><span style="color:#2563EB">ACADEMIC YEAR</span></th><td>2026-27</td></tr>
+  <tr><th align="left"><span style="color:#2563EB">REPOSITORY</span></th><td><a href="https://github.com/amol-rangrao-patil/PPS-Self-Learning">github.com/amol-rangrao-patil/PPS-Self-Learning</a></td></tr>
 </table>
 
 </div>
@@ -59,6 +63,8 @@ It covers:
 ## <span style="color:#DC2626">🧩 Assignment 1 — AI-Assisted Debugging</span>
 
 Assignment 1 uses AI to find, explain and fix three common C programming errors.
+The original mistakes and their corrections are shown below and in the
+[Assignment 1 debugging report](<Assignment 1 - Debugging Report.pdf>).
 
 ### 1A — Syntax Error
 
@@ -68,10 +74,10 @@ Assignment 1 uses AI to find, explain and fix three common C programming errors.
 | :--- | :--- | :--- |
 | Read and print age | Missing semicolon after `int age`; missing `&age` in `scanf` | Added `;` and changed input to `scanf("%d", &age)` |
 
+<span style="color:#DC2626"><strong>🔴 Original code — errors</strong></span>
 ```c
-int age;
-scanf("%d", &age);
-printf("Your age is %d\n", age);
+int age
+scanf("%d", age);
 ```
 
 ### 1B — Logical Error
@@ -82,8 +88,9 @@ printf("Your age is %d\n", age);
 | :--- | :--- | :--- |
 | Check pass or fail result | `=` assigned 40 instead of comparing marks | Used `marks >= 40` |
 
+<span style="color:#DC2626"><strong>🔴 Original code — error</strong></span>
 ```c
-if (marks >= 40) {
+if (marks = 40) {
     printf("Student has passed!\n");
 } else {
     printf("Student has failed.\n");
@@ -98,13 +105,12 @@ if (marks >= 40) {
 | :--- | :--- | :--- |
 | Print countdown from 5 to 1 | `count++` kept the counter greater than zero | Changed `count++` to `count--` |
 
+<span style="color:#DC2626"><strong>🔴 Original code — error</strong></span>
 ```c
 while (count > 0) {
     printf("Count: %d\n", count);
-    count--;
+    count++;
 }
-
-printf("Done!\n");
 ```
 
 ---
