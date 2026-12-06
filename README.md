@@ -1,3 +1,5 @@
+<div style="border: 3px solid #2563EB; border-radius: 12px; padding: 18px;">
+
 <div align="center">
 
 # <span style="color:#2563EB">Programming Through Problem Solving</span>
@@ -7,7 +9,7 @@
 <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=18&pause=1400&color=2563EB&center=true&vCenter=true&width=760&height=42&lines=Syntax+%26+Logic+Error+Fixes;File+Read+%26+Write;Loop-Based+Record+Handling;Compile+%26+Run+C+Programs" alt="Animated assignment work: debugging, file operations, loops, compiling and running" />
 
 [![Language](https://img.shields.io/badge/Language-C-A8B9CC?style=for-the-badge&logo=c&logoColor=white)](https://en.wikipedia.org/wiki/C_(programming_language))
-[![Compiler](https://img.shields.io/badge/Compiler-GCC-4EAA25?style=for-the-badge&logo=gnu&logoColor=white)](https://gcc.gnu.org/)
+[![IDE](https://img.shields.io/badge/IDE-Dev--C%2B%2B-2563EB?style=for-the-badge)](https://www.bloodshed.net/)
 [![Git](https://img.shields.io/badge/Tool-Git-F05032?style=for-the-badge&logo=git&logoColor=white)](https://git-scm.com/)
 [![GitHub](https://img.shields.io/badge/Platform-GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/amol-rangrao-patil/PPS-Self-Learning)
 
@@ -18,7 +20,7 @@
   <tr><th align="left">ROLL NUMBER / PRN</th><td>57</td></tr>
   <tr><th align="left">BRANCH</th><td>Computer Science and Engineering (Data Science)</td></tr>
   <tr><th align="left">DIVISION / BATCH</th><td>F3</td></tr>
-  <tr><th align="left">ACADEMIC YEAR</th><td>2025-26</td></tr>
+  <tr><th align="left">ACADEMIC YEAR</th><td>2026-27</td></tr>
   <tr><th align="left">REPOSITORY</th><td><a href="https://github.com/amol-rangrao-patil/PPS-Self-Learning">github.com/amol-rangrao-patil/PPS-Self-Learning</a></td></tr>
 </table>
 
@@ -201,27 +203,15 @@ PPS-Self-Learning/
 
 ## <span style="color:#9333EA">⚙️ Compile and Run</span>
 
-Run the following commands from the repository directory:
+Open the required `.c` file in **Dev-C++**, then select **Execute → Compile & Run** (or press **F11**). Enter the requested values in the console when prompted.
 
-```powershell
-gcc .\assignment1_a.c -o assignment1_a.exe
-.\assignment1_a.exe
-
-gcc .\assignment1_b.c -o assignment1_b.exe
-.\assignment1_b.exe
-
-gcc .\assignment1_c.c -o assignment1_c.exe
-.\assignment1_c.exe
-
-gcc .\assignment2.c -o assignment2.exe
-.\assignment2.exe
-
-gcc .\assignment3.c -o assignment3.exe
-.\assignment3.exe
-
-gcc .\assignment5.c -o assignment5.exe
-.\assignment5.exe
-```
+| Program | Run-time input |
+| :--- | :--- |
+| `assignment1_a.c` | Enter an age |
+| `assignment1_b.c` | Uses the sample mark value in the program |
+| `assignment1_c.c` | Runs the countdown automatically |
+| `assignment2.c` | Enter one roll number and name |
+| `assignment3.c`, `assignment5.c` | Enter roll number, name and marks for three students |
 
 ---
 
@@ -232,5 +222,7 @@ gcc .\assignment5.c -o assignment5.exe
 [![Open Repository](https://img.shields.io/badge/OPEN-PPS--Self--Learning-2563EB?style=for-the-badge&logo=github&logoColor=white)](https://github.com/amol-rangrao-patil/PPS-Self-Learning)
 
 <img src="https://capsule-render.vercel.app/api?type=waving&height=120&section=footer&color=0:2563EB,100:7C3AED" alt="Footer" />
+
+</div>
 
 </div>
