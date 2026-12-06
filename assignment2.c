@@ -5,7 +5,7 @@ int main() {
     int rollNo;
     char name[50];
 
-    /* "w" creates the file and removes old data before writing. */
+    /* "w" creates the file and remove's old data before writing. */
     FILE *file = fopen("student.txt", "w");
     if (file == NULL) {
         printf("Error opening file for writing!\n");
