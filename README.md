@@ -1,7 +1,3 @@
-<table border="4" bordercolor="#2563EB" cellpadding="10" cellspacing="0" width="100%">
-<tr><td>
-<table border="2" bordercolor="#9333EA" cellpadding="16" cellspacing="0" width="100%">
-<tr><td bgcolor="#F8FAFF">
 <div align="center">
 
 # <span style="color:#2563EB">Programming Through Problem Solving</span>
@@ -17,7 +13,7 @@
 
 ## 🧑‍🎓 Student Details
 
-<table align="center" border="2" bordercolor="#0EA5E9" cellpadding="8" cellspacing="0">
+<table align="center">
   <tr><th align="left">STUDENT</th><td>Amol Rangrao Patil</td></tr>
   <tr><th align="left">ROLL NUMBER / PRN</th><td>57</td></tr>
   <tr><th align="left">BRANCH</th><td>Computer Science and Engineering (Data Science)</td></tr>
@@ -27,10 +23,6 @@
 </table>
 
 </div>
-</td></tr>
-</table>
-</td></tr>
-</table>
 
 ---
 
