@@ -6,7 +6,7 @@ int main() {
     char name[50];           // Character array (string) to hold one student's name
     float marks;             // Variable to hold one student's marks (decimal value)
 
-    // ---------- STEP 1: WRITE MULTIPLE RECORDS TO A FILE ----------
+    // ---------- STEP 1 : WRITE MULTIPLE RECORDS TO A FILE ----------
 
     // fopen() opens/creates a file. "w" = write mode (creates new file or erases old content).
     // It returns a FILE pointer which we use to refer to the file later.
