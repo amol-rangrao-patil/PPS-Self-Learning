@@ -12,7 +12,7 @@ int main() {
     while (count > 0) {
         printf("Count: %d\n", count);
 
-        /* Error fixed: count-- ends the loop. */
+        /* Error fixed : count-- ends the loop. */
         count--;
     }
 
