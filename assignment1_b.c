@@ -9,7 +9,7 @@ int main() {
 
     printf("Checking student result...\n");
 
-    /* Error fixed: >= compares marks with 40. */
+    /* Error fixed : >= compares marks with 40. */
     if (marks >= 40) {
         printf("Student has passed!\n");
     } else {
