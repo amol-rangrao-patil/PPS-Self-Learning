@@ -81,6 +81,14 @@ Roll: 2 | Name: Sagar | Marks: 78.00
 Roll: 3 | Name: Priya | Marks: 92.00
 ```
 
+**Student records:**
+
+| Roll Number | Name | Marks |
+| :---: | :--- | :---: |
+| 1 | Amol | 85.00 |
+| 2 | Sagar | 78.00 |
+| 3 | Priya | 92.00 |
+
 ---
 
 ## Assignment 5: AI-Documented Code
