@@ -144,13 +144,7 @@ This program uses a `for` loop to accept three student records and store them in
 | 7 | `fopen("class_records.txt", "r")` | Reopen the file for reading |
 | 8 | `fgets()` | Read and print all records |
 
-### Student Records
-
-| Roll Number | Name | Marks |
-| :---: | :--- | :---: |
-| 1 | Amol | 85.00 |
-| 2 | Sagar | 78.00 |
-| 3 | Priya | 92.00 |
+**Result:** The program writes three entered records to the file, then reads and displays them in the terminal.
 
 ---
 
@@ -226,19 +220,6 @@ gcc .\assignment3.c -o assignment3.exe
 gcc .\assignment5.c -o assignment5.exe
 .\assignment5.exe
 ```
-
----
-
-## <span style="color:#CA8A04">🎯 Learning Outcomes</span>
-
-- Identify and fix syntax, logical and infinite-loop errors.
-- Use AI tools to explain and correct C programs.
-- Create, write, read and close text files.
-- Use `fopen()`, `fprintf()`, `fgets()` and `fclose()` correctly.
-- Use a `for` loop to process multiple records.
-- Add clear comments to C source code.
-- Maintain a public GitHub repository and README.
-- Compile and test C programs using GCC.
 
 ---
 
