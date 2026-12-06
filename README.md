@@ -1,3 +1,5 @@
+<table border="2" cellpadding="14" cellspacing="0" width="100%">
+<tr><td>
 <div align="center">
 
 # <span style="color:#2563EB">Programming Through Problem Solving</span>
@@ -13,7 +15,7 @@
 
 ## 🧑‍🎓 Student Details
 
-<table align="center">
+<table align="center" border="1" cellpadding="8" cellspacing="0">
   <tr><th align="left">STUDENT</th><td>Amol Rangrao Patil</td></tr>
   <tr><th align="left">ROLL NUMBER / PRN</th><td>57</td></tr>
   <tr><th align="left">BRANCH</th><td>Computer Science and Engineering (Data Science)</td></tr>
@@ -23,16 +25,8 @@
 </table>
 
 </div>
-
----
-
-<div align="center">
-
-[![Open Bordered Project Page](https://img.shields.io/badge/OPEN-Double--Border%20Project%20Page-1D4ED8?style=for-the-badge)](readme-design/index.html)
-
-</div>
-
-> **To view it as a website:** Open [`readme-design/index.html`](readme-design/index.html) locally, or enable GitHub Pages in **Settings → Pages** and use the `/readme-design/` path.
+</td></tr>
+</table>
 
 ---
 
@@ -204,8 +198,6 @@ PPS-Self-Learning/
 ├── assignment2.c
 ├── assignment3.c
 ├── assignment5.c
-├── readme-design/
-│   └── index.html
 └── README.md
 ```
 
